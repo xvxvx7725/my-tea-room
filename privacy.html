@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>개인정보 처리방침 - 나만의 찻집</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="config.js"></script>
+<style>
+body{margin:0 auto;max-width:680px;padding:32px 20px 60px;background:#fbfaf4;color:#1f2b27;font:16px/1.7 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+h1{font-size:26px}h2{font-size:18px;margin:28px 0 4px}p,ul{margin:4px 0}ul{padding-left:20px}a{color:#2f6b5a}
+</style>
+</head>
+<body>
+<h1>개인정보 처리방침</h1>
+<p>‘나만의 찻집’이 회원의 개인정보를 어떻게 다루는지 알려 드려요. 로그인하지 않고 하면 아래 정보를 모으지 않고, 게임 기록은 쓰는 기기의 브라우저에만 남아요.</p>
+<h2>모으는 정보와 쓰는 까닭</h2>
+<ul>
+<li>아이디, 이메일 주소, 비밀번호: 회원을 확인하고 로그인하는 데 써요. 비밀번호는 알아볼 수 없게 바꿔서 보관해요.</li>
+<li>간편 로그인을 쓴 경우 그 서비스가 알려 준 이메일, 이름, 프로필 사진: 회원을 확인하고 시작 화면에 보여 주는 데 써요.</li>
+<li>게임 기록(찻집 이름, 주인 이름, 진행 상황): 다른 기기에서도 이어서 할 수 있게 저장해요. ‘혼자 마시기’의 찻자리 일기는 서버로 보내지 않고 쓰는 기기의 브라우저에만 남아요.</li>
+<li>접속 기록(IP 주소, 접속 시각, 브라우저 종류): 로그인 과정에서 저절로 남고, 잘못된 접속을 막는 데 써요.</li>
+</ul>
+<h2>보관 기간</h2>
+<p>회원에서 탈퇴할 때까지 보관하고, 탈퇴하면 계정과 게임 기록을 바로 지워요. 서버의 접속 기록과 백업은 보관 기간이 끝나면 지워져요.</p>
+<h2>맡기는 곳</h2>
+<p>회원 정보와 게임 기록의 보관은 Supabase, Inc.에 맡겨요. 그 밖의 곳에 팔거나 넘기지 않아요. 글꼴과 프로그램 파일을 받을 때 Google Fonts와 jsDelivr에 접속하며, 이때 IP 주소가 전달돼요.</p>
+<h2>회원의 권리</h2>
+<p>시작 화면에서 언제든 기록을 지우거나 ‘회원 탈퇴’를 할 수 있어요. 내 정보를 보거나 고치고 싶으면 아래로 연락해 주세요.</p>
+<h2>나이</h2>
+<p>만 14세가 안 된 사람은 가입할 수 없어요. 로그인 없이는 누구나 할 수 있어요.</p>
+<h2>운영자와 문의</h2>
+<p id="who"></p>
+<p><a href="./">게임으로 돌아가기</a></p>
+<script>
+const c=window.DADO||{};
+document.getElementById('who').textContent=c.owner&&c.contact?`${c.owner}, ${c.contact}`:'운영자 정보가 아직 적혀 있지 않아요.';
+</script>
+</body>
+</html>
